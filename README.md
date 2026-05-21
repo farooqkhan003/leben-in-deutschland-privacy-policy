@@ -28,6 +28,6 @@ To request deletion of crash log data collected via Firebase, contact us at the 
 
 ## 6. Contact
 
-For any privacy questions: [faaf.tech.solutions@gmail.com]
+For any privacy questions: faaf.tech.solutions@gmail.com
 
 Developer: FAAF Tech Solutions
